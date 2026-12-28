@@ -1,0 +1,20 @@
+{
+  "span_m": 2.4,
+  "area_m2": 0.576,
+  "taper_bounds": [0.3, 1.0],
+  "twist_bounds_deg": [-4.0, 2.0],
+  "alpha_bounds_deg": [-2.0, 10.0],
+  "lift_levels": [0.4, 0.5, 0.6],
+  "base_mesh": [24, 16],
+  "check_meshes": [[48, 16], [24, 32]],
+  "mesh_relative_tolerance": 0.02,
+  "lift_tolerance": 0.00001,
+  "trim_max_calls": 8,
+  "geometry_count": 50,
+  "sampling_seed": 61021,
+  "request_count": 10,
+  "seeds": [11, 23, 37, 51, 73],
+  "calls_per_request": 120,
+  "validation_drag_relative_rmse": 0.02,
+  "validation_alpha_rmse_deg": 0.2
+}

@@ -1,0 +1,9 @@
+# Optional independent numerical-verification solver; not required by the app.
+# Install separately without changing the already-trained model runtime.
+aerosandbox==4.2.10
+casadi==3.8.1
+neuralfoil==0.3.3
+dill==0.4.1
+sortedcontainers==2.4.0
+seaborn==0.13.2
+tqdm==4.70.1

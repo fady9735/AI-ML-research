@@ -1,0 +1,21 @@
+{
+  "training_seeds": [81021, 81022, 81023],
+  "optimiser_seeds": [11, 23, 37, 51, 73],
+  "order_seed": 81024,
+  "workload_sizes": [1, 5, 10, 25, 50, 100],
+  "search_mesh": [24, 16],
+  "resolution_pairs": [[[40, 24], [48, 32]], [[48, 32], [64, 40]]],
+  "maximum_ratio_change": 0.0005,
+  "maximum_absolute_drag_change": 0.005,
+  "quality_tolerance": 0.002,
+  "forward_cap_per_request": 120,
+  "derivative_cap_per_request": 40,
+  "training_cap": 520,
+  "initial_training_geometries": 20,
+  "additional_training_geometries": 15,
+  "validation_geometries": 7,
+  "test_geometries": 8,
+  "adaptive_batch_size": 5,
+  "adaptive_pool_size": 1024,
+  "committee_size": 5
+}

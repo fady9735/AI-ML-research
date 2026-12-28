@@ -1,0 +1,15 @@
+{
+  "request_seed": 104743,
+  "optimiser_seed": 101,
+  "request_count": 12,
+  "minimum_parent_distance": 1e-8,
+  "global_forward_cap": 4000,
+  "search_mesh": [24, 16],
+  "reference_mesh": [40, 24],
+  "audit_mesh": [48, 32],
+  "forward_cap_per_request": 120,
+  "derivative_cap_per_request": 40,
+  "quality_tolerance": 0.002,
+  "maximum_ratio_change": 0.0005,
+  "maximum_absolute_drag_change": 0.005
+}

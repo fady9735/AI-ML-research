@@ -1,0 +1,5 @@
+# Wing dependencies require Python 3.12 or newer.
+# Install in this copy's virtual environment after: pip install -e '.[website,dev]'
+openaerostruct==2.12.0
+openmdao==3.45.1
+networkx==3.7

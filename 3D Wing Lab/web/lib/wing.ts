@@ -1,0 +1,9 @@
+import type { Design } from './api';
+export type Section = Pick<Design, 'm'|'p'|'t'>;
+export type WingDesign = {span:number;root_chord:number;tip_chord:number;sweep:number;dihedral:number;tip_twist:number;root_airfoil:Section;tip_airfoil:Section};
+export type WingGeometry = {vertices:number[][];faces:number[][];sections:number[][][];area_m2:number;aspect_ratio:number;mean_aerodynamic_chord_m:number};
+export type WingReport = {run_id?:string;kind:string;design:WingDesign;flight:{alpha:number;speed_m_s:number};coefficients:{CL:number;CD_induced:number;CD_profile_estimate:number|null;CD_total_estimate:number|null;LD_estimate:number|null;CM_pitch_inviscid:number};geometry:{planform_area_m2:number;solver_reference_area_m2:number;aspect_ratio:number};forces:{lift_n:number};strips:{y_m:number;chord_m:number;reynolds:number;cl_vlm:number;alpha_effective_deg:number|null;cd_profile_estimate:number|null}[];solver_calls:number;elapsed_seconds:number;warnings:string[];limitations:string[]};
+export type WingSearch = {run_id:string;kind:string;baseline:WingReport|null;best:WingReport|null;estimated_drag_reduction_percent:number|null;solver_calls:number;elapsed_seconds:number;candidate_budget:number;target_cl:number;history:{candidate:number;alpha_deg?:number;CL?:number;CD_total_estimate?:number|null;status:string;error?:string}[];note:string};
+export const DEFAULT_WING:WingDesign={span:2.4,root_chord:.30,tip_chord:.18,sweep:5,dihedral:3,tip_twist:-2,root_airfoil:{m:.02,p:.4,t:.12},tip_airfoil:{m:.02,p:.4,t:.12}};
+export type WingModelStatus={ready:boolean;note:string;selected?:string;bounds?:Record<string,number[]>;counts?:Record<string,number>;independent?:Record<string,{rmse:number;nrmse:number;r2:number}>;mesh?:{half_span_panels:number;chord_panels:number}};
+export type WingPrediction={kind:string;coefficients:{CL:number;CD_induced:number;CM_pitch_inviscid:number};model_sha256:string;solver_verified:boolean;limitations:string[]};

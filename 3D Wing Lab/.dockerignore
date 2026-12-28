@@ -1,0 +1,14 @@
+.venv
+.tools
+data
+results
+site-data
+web/node_modules
+web/.next
+__pycache__
+*.pyc
+.pytest_cache
+.mplconfig
+.git
+.env
+archive

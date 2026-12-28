@@ -1,0 +1,8 @@
+{
+  "base_mesh": [8, 2],
+  "check_meshes": [[16, 2], [8, 4]],
+  "geometry_count": 12,
+  "request_count": 2,
+  "seeds": [11],
+  "calls_per_request": 160
+}
