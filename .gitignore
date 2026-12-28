@@ -15,3 +15,4 @@ web/node_modules/
 web/.next/
 web/*.tsbuildinfo
 .env
+archive/2d-trained-20261011T093145Z/project.tar.gz
